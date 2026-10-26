@@ -33,7 +33,7 @@ JIN 的 Chibi 短剧和社交短视频：Q 版角色进入真实生活空间，�
 | Sera 作后景 OB、彩蛋 | [Sera 后景 OB](references/sera-background-ob-watermark.md) |
 | JIN 说“写”之前或之后需要问什么：底稿、结构、风格段、出镜名单、结尾；做资产图前 | [制作影片前的询问流程](references/pre-production-questions.md)；每轮最多 3 问，答过的不再问 |
 | 新日常主题、无厘头、奇怪动作表达情绪 | [无厘头剧情知识](references/absurd-comedy-story.md)；只要剧情时不提前写镜头或 Prompt；用户明确要治愈、安静观察，或已有剧情、BASE 时以那些为准，不硬改成无厘头 |
-| 本体 × Q版、多个本体与 Q版、加入新角色 | [混合角色知识](references/body-q-comedy.md)；分别确认身份、形态与声音权限 |
+| 本体 × Q版、多个本体与 Q版、加入新角色 | [混合角色知识](references/body-q-comedy.md)；分别确认身份、形态与声音权限；Malfoy 一对（Q 版＋成女 CGI）的参考图和决定也在这里 |
 | 1–2 分钟故事、其他明确长片时长、同一故事跨多个片段 | [长故事知识](references/long-story-knowledge.md)；已有完整剧情直接使用 |
 | 用户已交代剧情并要求视频提示词，或说“先按照模板生成” | [剧情转 Prompt](references/story-to-prompt.md)；直接继承已定剧情；用哪种格式见下面“输出格式” |
 | 用户要求统一分镜模板、LibTV 式镜头卡或逐镜交付 | [统一输出模板](assets/clean-template.md)；不因此重写已接受的 BASE |
