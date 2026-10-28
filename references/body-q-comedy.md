@@ -40,7 +40,8 @@
 - **声音〔JIN 2026-10-26〕：** 两位都说英语；Q 版软萌可爱，成女清亮的少女音；成女的英伦口音试过一次。台词是 Claude 拟的（Welcome home! / I missed you!），不是 JIN 说的。
 - **尺寸：** Q 版 Malfoy 不是巴掌大小。写“比 POV 矮很多，POV 蹲下才抱得到”（这是 JIN 要的动作带出的关系），不写数字身高；和三小只同框时再写“比三小只大得多”。
 - **写法备注（Claude 的做法，不是 JIN 的规则）：** 提示词里没有写作品名，只写看得见的东西。
-- **实测（单次，只有 JIN 口述）：** Q 版加成女的 15 秒欢迎回家（走廊，POV 蹲下抱 Q 版，成女稍后从房间出来抱 POV，英文对白，英伦口音）：JIN 说“生成了完全没问题”，细节没说，版本没报。案例见 [video-exp](https://github.com/weoiquan-art/video-exp-/blob/main/sources/chibi/cases/2026-10-26-malfoy-welcome-home-q-and-adult-english/case.md)。三小只加这两位的 30 秒（2.5，带整数秒的时间段）已写，还没有生成结果。
+- **实测（单次，只有 JIN 口述）：** Q 版加成女的 15 秒欢迎回家（走廊，POV 蹲下抱 Q 版，成女稍后从房间出来抱 POV，英文对白，英伦口音）：JIN 说“生成了完全没问题”，细节没说，版本没报。案例见 [video-exp](https://github.com/weoiquan-art/video-exp-/blob/main/sources/chibi/cases/2026-10-26-malfoy-welcome-home-q-and-adult-english/case.md)。三小只加这两位的 30 秒（2.5，带整数秒的时间段）已生成（单次）：JIN 说三件事的逻辑都对，节奏、可爱度没评价。
+- **实测（单次，JIN 口述）：**草原 25 秒（Q 版变成女，2.5，两次切镜）：成女跑来时的叫声提示词写 `{pottaaaa！！}`，JIN 说生成的声音只有 aaaa（没有字幕），不确定是不是只抽一次的缘故。自造的叫声字面不一定被念出来；想要的是"拖长的开心叫声"就按声音方式写（清亮的少女音、拖长、开心）。案例对照在项目文档（私有）。
 
 ## 喜剧处罚与有限奇幻
 
