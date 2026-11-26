@@ -3,6 +3,8 @@ name: qversion-social-short-video
 description: JIN 的 Chibi（Q 版）项目：世界观与 Q 版专用写法。写、改、审任何涉及菲比、糯糯、Q版 Sera、咕嘎、胖糯糯、Q版 Malfoy、deep（原叫大肥鱼），或本体 × Q版 的 Seedance 视频提示词、剧情、资产图之前读：角色 Canon、出镜规则、固定画风层、拟声词与发声配置、欢迎回家母版、内容结构、Q 版专用写法。通用的提示词写法和镜头不在这里，要同时读 jin-seedance-prompt-logic（总提示词 guide）和 camera-motion-exp（镜头）。 Worldview and Q-version-specific rules for JIN's Chibi project (the four Q-version characters Phoebe 菲比, Nuonuo 糯糯, Q-version Sera and Gu-Ga 咕嘎, plus Fat Nuonuo, Q-version Malfoy, deep (DeepSeek Q version), and full-size characters with their Q versions). Read before writing, changing or reviewing any Seedance prompt, story or asset that involves them. General prompt-writing rules are not here, so also read jin-seedance-prompt-logic and camera-motion-exp.
 ---
 
+> **2026-11-26 起停止更新。** 角色、Q 版、欢迎回家母版已经搬到 prompit-logic（`角色/`、`类型/Q版.md`、`母版/欢迎回家/`），以那边为准；这里只留作旧版存档。
+
 # Q版 Chibi：世界观与 Q 版专用写法
 
 这个 Skill 只放两类东西：**Chibi 项目的世界观**（角色、出镜规则、固定画风层、发声配置）和 **Q 版专用写法**（只有 Q 版才用的做法、母版、内容结构）。
